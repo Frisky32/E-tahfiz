@@ -1,0 +1,6 @@
+{
+  "name": "e-TAhfiz – Mushalla Tahfiz Nurul Haq Tabiang Jabua",
+  "description": "Website informasi dan sistem pemantauan hafalan serta kehadiran santri Mushalla Tahfiz Nurul Haq Tabiang Jabua.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
